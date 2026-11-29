@@ -1,0 +1,16 @@
+{
+  "name": "practica-7-api-productos-mongoDB",
+  "version": "1.0.0",
+  "description": "Práctica 7 - API REST de productos con Express (preparación para MongoDB)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "mongodb": "^7.9.1",
+    "mongoose": "^9.13.1"
+  }
+}
