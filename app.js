@@ -18,8 +18,8 @@ app.use(express.json())
 // Conexión a MongoDB con Mongoose
 // ============================================================
 // mongoose.connect() devuelve una Promise: .then() se ejecuta si la
-// conexión se establece y .catch() si falla. Por ahora las rutas no
-// usan la base de datos; solo se comprueba que la conexión funciona.
+// conexión se establece y .catch() si falla. Las rutas de más abajo
+// usan el modelo Producto para consultar MongoDB.
 const mongoose = require('mongoose')
 const MONGODB_URI = process.env.MONGODB_URI
 const Producto = require('./models/Producto')

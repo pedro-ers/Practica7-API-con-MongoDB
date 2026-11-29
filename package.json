@@ -1,7 +1,7 @@
 {
   "name": "practica-7-api-productos-mongoDB",
   "version": "1.0.0",
-  "description": "Práctica 7 - API REST de productos con Express (preparación para MongoDB)",
+  "description": "Práctica 7 - API REST de productos con Express y MongoDB",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",

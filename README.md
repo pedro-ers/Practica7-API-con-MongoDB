@@ -1,6 +1,6 @@
 # Práctica 7 - API REST de productos
 
-> Estado actual: almacenamiento en memoria. La integración con MongoDB está pendiente.
+> Almacenamiento: MongoDB Atlas mediante Mongoose. El modelo `Producto` está en `models/Producto.js` y los identificadores son `_id` de MongoDB.
 
 ## Cómo ejecutar
 
